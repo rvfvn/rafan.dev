@@ -1,1 +1,7 @@
-this is the repo where my website is hosted
+[Home](https://rafan.dev)
+[Blog](https://rafan.dev/blog)
+[Posts](https://rafan.dev/posts)
+[Research](https://rafan.dev/research)
+[PPE](https://rafan.dev/ppe)
+[Notes](https://rafan.dev/notes)
+[Pedagogy](https://rafan.dev/pedagogy)
